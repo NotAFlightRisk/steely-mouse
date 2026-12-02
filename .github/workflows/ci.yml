@@ -203,7 +203,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Install Nix
-        uses: cachix/install-nix-action@v31
+        uses: cachix/install-nix-action@v32
       - name: Build the flake
         run: nix build --print-build-logs
       - name: Run the built binary
